@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<title>採用サイト ご提案資料 v2 ｜ 株式会社フォリオ</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Oswald:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+    color: #111;
+    background: #efeeea;
+    line-height: 1.7;
+  }
+  .font-en { font-family: "Oswald", sans-serif; letter-spacing: 0.04em; }
+
+  /* スライド+台本の row */
+  .slide-row {
+    display: flex;
+    gap: 16px;
+    max-width: 1720px;
+    margin: 24px auto;
+    align-items: stretch;
+    padding: 0 16px;
+  }
+  .slide {
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh;
+    padding: 80px 80px 60px;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+  .slide-num {
+    position: absolute;
+    top: 32px;
+    right: 32px;
+    font-family: "Oswald", sans-serif;
+    font-size: 12px;
+    color: #999;
+    letter-spacing: 0.2em;
+  }
+  .slide-tag {
+    position: absolute;
+    top: 32px;
+    left: 80px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 11px;
+    color: #888;
+    letter-spacing: 0.2em;
+    font-weight: 700;
+  }
+  .slide-tag::before {
+    content: '';
+    width: 24px;
+    height: 1px;
+    background: #FFDE00;
+  }
+
+  /* 台本パネル */
+  .script-panel {
+    width: 380px;
+    flex-shrink: 0;
+    background: #1a1a1a;
+    color: #e8e8e8;
+    padding: 50px 28px 28px;
+    font-size: 12px;
+    line-height: 1.9;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    position: relative;
+  }
+  .script-panel::before {
+    content: 'SCRIPT';
+    position: absolute;
+    top: 20px;
+    right: 28px;
+    font-family: "Oswald", sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: #FFDE00;
+  }
+  .script-panel h4 {
+    font-size: 13px;
+    font-weight: 700;
+    color: #FFDE00;
+    margin-bottom: 12px;
+    border-left: 3px solid #FFDE00;
+    padding-left: 8px;
+  }
+  .script-panel .talk {
+    background: #2a2a2a;
+    padding: 14px 16px;
+    margin-bottom: 14px;
+    border-radius: 4px;
+    font-size: 12px;
+  }
+  .script-panel .stage {
+    color: #FFDE00;
+    font-weight: 700;
+    margin: 18px 0 8px;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+  }
+  .script-panel .react {
+    color: #888;
+    font-size: 11px;
+    margin-top: 6px;
+    margin-bottom: 14px;
+    font-style: italic;
+  }
+  .script-panel .timing {
+    background: #FFDE00;
+    color: #111;
+    padding: 6px 10px;
+    display: inline-block;
+    font-family: "Oswald", sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    margin-bottom: 16px;
+  }
+
+  /* マーカー (蛍光ペン風で多行でも安全) */
+  .marker {
+    background: linear-gradient(transparent 55%, #FFDE00 55%);
+    padding: 0 2px;
+    /* 行ボックスに影響しない */
+  }
+  /* ボックス型マーカー（単行用） */
+  .marker-box {
+    background: #FFDE00;
+    padding: 2px 6px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  .quote-box { border-left: 4px solid #FFDE00; padding: 16px 24px; background: #fafaf5; }
+  .ttl { font-weight: 900; letter-spacing: -0.02em; line-height: 1.45; }
+  .data-table th, .data-table td { padding: 14px 20px; border-bottom: 1px solid #e5e5e5; vertical-align: top; }
+  .data-table th { text-align: left; font-weight: 700; width: 200px; background: #fafaf5; }
+  .tl-row { display: flex; gap: 28px; padding: 18px 0; border-top: 1px solid #e5e5e5; align-items: flex-start; }
+  .tl-row:first-child { border-top: 2px solid #111; }
+  .tl-day { font-family: "Oswald", sans-serif; font-weight: 700; font-size: 18px; color: #888; min-width: 100px; }
+  .tl-day.hot { color: #111; }
+  .stage-row { display: flex; align-items: center; padding: 10px 0; border-top: 1px solid #eee; gap: 16px; }
+  .stage-num { font-family: "Oswald", sans-serif; font-weight: 700; width: 40px; color: #999; font-size: 24px; }
+  .stage-label { font-weight: 700; min-width: 200px; }
+  .stage-row.target { background: #fff8d6; padding-left: 8px; padding-right: 8px; border-left: 4px solid #FFDE00; }
+  .stage-row.target .stage-num { color: #111; }
+  .compare-box { padding: 24px; border: 1px solid #ccc; }
+  .compare-box.bad { background: #fafafa; }
+  .compare-box.good { background: #fff8d6; border: 1px solid #111; }
+
+  /* コントロールバー */
+  .control-bar {
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    z-index: 100;
+    display: flex;
+    gap: 8px;
+  }
+  .control-bar button {
+    background: #111;
+    color: #fff;
+    border: 0;
+    padding: 10px 18px;
+    font-family: "Oswald", sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  }
+  .control-bar button.active {
+    background: #FFDE00;
+    color: #111;
+  }
+
+  /* プレゼンモード時 */
+  body.present-mode .script-panel { display: none; }
+  body.present-mode .slide-row { max-width: 1280px; }
+  body.present-mode .control-bar button.present-toggle { background: #FFDE00; color: #111; }
+
+  @media print {
+    @page { size: A4 landscape; margin: 0; }
+    body { background: #fff; }
+    .slide-row {
+      margin: 0;
+      max-width: 100%;
+      padding: 0;
+      page-break-after: always;
+      page-break-inside: avoid;
+      height: 210mm;  /* A4 landscape height */
+      align-items: stretch;
+    }
+    .slide {
+      box-shadow: none;
+      padding: 24px 30px 20px;
+      min-height: auto;
+      flex: 1;
+      font-size: 11pt;
+    }
+    .slide h1 { font-size: 22pt !important; }
+    .slide h2 { font-size: 16pt !important; }
+    .slide h3 { font-size: 13pt !important; }
+    .script-panel {
+      width: 280px;
+      flex-shrink: 0;
+      padding: 30px 18px 18px;
+      font-size: 9pt;
+      line-height: 1.7;
+    }
+    .script-panel .talk {
+      padding: 8px 10px;
+      margin-bottom: 8px;
+      font-size: 9pt;
+    }
+    .script-panel h4 { font-size: 10pt; }
+    .control-bar { display: none; }
+    .slide-num { font-size: 9pt; }
+    .slide-tag { font-size: 8pt; }
+    /* 大文字英字を縮小 */
+    .font-en[class*="text-["] { font-size: 60px !important; }
+  }
+
+  @media (max-width: 1100px) {
+    .slide-row { flex-direction: column; }
+    .script-panel { width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+
+<!-- ============================================ -->
+<!-- コントロールバー -->
+<!-- ============================================ -->
+<div class="control-bar">
+  <button class="present-toggle" onclick="document.body.classList.toggle('present-mode'); this.classList.toggle('active');">
+    プレゼンモード
+  </button>
+  <span style="background:#fff;color:#111;padding:10px 14px;font-family:Oswald,sans-serif;font-size:11px;letter-spacing:0.15em;box-shadow:0 2px 6px rgba(0,0,0,0.15);">
+    PROPOSAL v2 ／ SCRIPT v0.5 整合版
+  </span>
+</div>
+
+
+<!-- ============================================ -->
+<!-- Slide 01: 表紙 -->
+<!-- ============================================ -->
+<div class="slide-row">
+  <section class="slide justify-between">
+    <div class="slide-num">01 / 11</div>
+    <div></div>
+
+    <div class="my-auto">
+      <div class="text-xs font-bold tracking-[0.3em] text-gray-500 mb-8">RECRUIT SITE PROPOSAL — 2026.04</div>
+      <div class="font-en text-[80px] md:text-[100px] font-bold leading-[0.95] mb-2 text-gray-300">FOR YOUR</div>
+      <div class="font-en text-[80px] md:text-[100px] font-bold leading-[0.95] mb-12">RECRUITMENT.</div>
+
+      <h1 class="ttl text-3xl md:text-5xl mb-10">
+        戦略を、<br>
+        <span class="marker">求職者の目に届く形にする。</span>
+      </h1>
+      <p class="text-base text-gray-700 leading-loose max-w-2xl">
+        キックオフでお決めいただいた採用戦略案を、<br>
+        そのまま読めるサイトに翻訳する採用サイトのご提案です。
+      </p>
+
+      <div class="grid grid-cols-3 gap-8 mt-16 pt-10 border-t border-gray-300 max-w-3xl">
+        <div>
+          <div class="text-xs text-gray-500 tracking-widest mb-2">PRICE</div>
+          <div class="font-en text-3xl font-bold">¥10,000<span class="text-base font-normal">/月</span></div>
+        </div>
+        <div>
+          <div class="text-xs text-gray-500 tracking-widest mb-2">LAUNCH</div>
+          <div class="font-en text-3xl font-bold">2 weeks</div>
+        </div>
+        <div>
+          <div class="text-xs text-gray-500 tracking-widest mb-2">CANCEL</div>
+          <div class="font-en text-3xl font-bold">Anytime</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex justify-between text-xs text-gray-500 mt-12 pt-6 border-t border-gray-200">
+      <span>株式会社フォリオ｜専属人事サービス クロスセルオプション</span>
+      <span>${クライアント名} 様</span>
+    </div>
+  </section>
+  <aside class="script-panel">
+    <div class="timing">SLIDE 01 ｜ 〜30秒</div>
+    <h4>挨拶 + スライドを開く</h4>
+    <p>このスライドはZoom画面共有を始めた時に表示。表紙なので軽く触れるだけ。本格的な話はスライド2から。</p>
+    <div class="talk">
+      「本日もお時間ありがとうございます。<br>
+      キックオフ、改めてお疲れさまでした。」
+    </div>
+    <p class="text-gray-400 text-xs mt-4">▶ 次のスライドに移る</p>
+  </aside>
+</div>
+
+
+<!-- ============================================ -->
+<!-- Slide 02: 序章 -->
+<!-- ============================================ -->
+<div class="slide-row">
+  <section class="slide">
+    <div class="slide-tag">序章 — INTRO</div>
+    <div class="slide-num">02 / 11</div>
+
+    <div class="my-auto pt-16">
+      <h2 class="ttl text-2xl md:text-4xl mb-10 max-w-3xl">
+        キックオフで作った<br>
+        採用戦略案、<br>
+        <span class="marker">あの後、どうなっていますか？</span>
+      </h2>
+
+      <p class="text-base text-gray-700 leading-loose max-w-3xl mb-12">
+        おそらく、こんな状態ではないでしょうか。
+      </p>
+
+      <div class="grid md:grid-cols-3 gap-px bg-gray-300 max-w-5xl">
+        <div class="bg-white p-8">
+          <div class="font-en text-3xl font-bold text-gray-300 mb-4">①</div>
+          <p class="text-sm leading-[2]">PDF で送られてきた。<br>開いて、目を通して、<strong>そのまま閉じた</strong>。</p>
+        </div>
+        <div class="bg-white p-8">
+          <div class="font-en text-3xl font-bold text-gray-300 mb-4">②</div>
+          <p class="text-sm leading-[2]">求人媒体（Indeed等）には、<br>たぶん反映されている。<strong>たぶん</strong>。</p>
+        </div>
+        <div class="bg-white p-8">
+          <div class="font-en text-3xl font-bold text-gray-300 mb-4">③</div>
+          <p class="text-sm leading-[2]">自社の採用ページは<br><strong>古いまま</strong>。最近、見ていない。</p>
+        </div>
+      </div>
+
+      <div class="mt-12 max-w-3xl">
+        <p class="text-lg font-bold leading-relaxed">
+          本提案は、せっかく作った戦略案を、<br>
+          <span class="marker">"動く採用サイト" として実装する</span> ご提案です。
+        </p>
+      </div>
+    </div>
+  </section>
+  <aside class="script-panel">
+    <div class="timing">SLIDE 02 ｜ 約2分</div>
+    <h4>キックオフ振り返り + 切り出し</h4>
+    <div class="stage">▶ ウォーマー</div>
+    <div class="talk">
+      「今日の話の前に、1点だけ確認させてください。キックオフで決まった御社の採用戦略、ざっくり言うと——<br>
+      ターゲットは『前職で人間関係に疲れた30代の中途』、訴求軸は『怒鳴る人がいない・黙々と仕事に集中できる』、<br>
+      媒体は Indeed をメインに、自社の声でも発信していくという形でしたね。<br>
+      ここまでは合ってますか？」
+    </div>
+    <div class="react">→ 社長: はい、その通り</div>
+
+    <div class="stage">▶ ★ 切り出し</div>
+    <div class="talk">
+      「ありがとうございます。今日お話したいのは、その戦略を、<strong>採用サイトへ組み込む</strong>というオプションについてです。<br>
+      価格的には月1万で非常に安価なものになるんですけど、」
+    </div>
+    <div class="talk">
+      「最初にお断りしておくと、一般的に思い浮かべる『採用サイト』とは <strong>別物</strong> なので、そこの認識合わせから入らせてもらってもよろしいでしょうか？」
+    </div>
+    <div class="talk">
+      「で、認識合わせの前に、一つ気になる <strong>構造的な問題</strong> から話させてください」
+    </div>
+    <p class="text-gray-400 text-xs mt-4">▶ Slide 03 へ。課題提示から入る（v0.5: パンフレット話は本質パートで後ろに移動）</p>
+  </aside>
+</div>
+
+
+<!-- ============================================ -->
+<!-- Slide 03: 課題① -->
+<!-- ============================================ -->
+<div class="slide-row">
+  <section class="slide">
+    <div class="slide-tag">第1章 — 課題 ①</div>
+    <div class="slide-num">03 / 11</div>
+
+    <div class="my-auto pt-16">
+      <div class="font-en text-xs tracking-widest text-gray-500 mb-3">STRUCTURAL ISSUE</div>
+      <h2 class="ttl text-2xl md:text-4xl mb-12">
+        戦略の反映が遅れる、<br>
+        <span class="marker">構造的な問題。</span>
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-8 mb-12">
+        <div class="compare-box">
+          <div class="text-xs font-bold tracking-widest text-gray-500 mb-3">求人媒体 (Indeed等)</div>
+          <div class="font-en text-5xl font-bold mb-3">1〜2 days</div>
+          <p class="text-sm text-gray-700 leading-[1.9]">
+            媒体管理画面で文言を変えれば、<br>
+            翌日には新しい原稿が掲載されます。
+          </p>
+        </div>
+        <div class="compare-box bad">
+          <div class="text-xs font-bold tracking-widest text-gray-500 mb-3">自社の採用ページ</div>
+          <div class="font-en text-5xl font-bold mb-3 text-gray-400">数ヶ月〜放置</div>
+          <p class="text-sm text-gray-700 leading-[1.9]">
+            制作会社や代理店を経由するため、<br>
+            戦略を変えても、古い内容のままになりがち。
+          </p>
+        </div>
+      </div>
+
+      <div class="quote-box max-w-4xl">
+        <p class="text-base font-bold leading-relaxed">
+          本来、最も大事に運用すべき自社サイトが、<br>
+          最も <strong class="text-gray-900">"反映が遅い場所"</strong> になってしまっている。
+        </p>
+      </div>
+    </div>
+  </section>
+  <aside class="script-panel">
+    <div class="timing">SLIDE 03 ｜ 約2分</div>
+    <h4>戦略不整合の構造を語る</h4>
+    <div class="stage">▶ 共感誘導</div>
+    <div class="talk">
+      「これ、よくあるパターンなんですけど、求人媒体——Indeedとか——は <strong>1〜2日で書き換えられる</strong> んですよ。<br>
+      その日に思いついたコピーを翌日には出せる。」
+    </div>
+    <div class="talk">
+      「でも、自社の採用ページって、制作会社さんや代理店を経由するので、戦略を変えても <strong>古い内容のまま</strong> になりがちです。<br>
+      数ヶ月経っても更新されなかったり、ってザラにあります。」
+    </div>
+    <div class="stage">▶ ★ 反転（同意誘導）</div>
+    <div class="talk">
+      「つまり、本来一番大事に運用すべき自社サイトが、一番 <strong>反映が遅い場所</strong> になっちゃってる。<br>
+      こういう状態、心当たりありませんか？」
+    </div>
+    <div class="react">→ 社長: ……うん、思い当たります</div>
+    <p class="text-gray-400 text-xs mt-4">▶ 次のスライドで結果（戦略不整合）を見せる</p>
+  </aside>
+</div>
+
+
+<!-- ============================================ -->
+<!-- Slide 04: 課題② -->
+<!-- ============================================ -->
+<div class="slide-row">
+  <section class="slide">
+    <div class="slide-tag">第1章 — 課題 ②</div>
+    <div class="slide-num">04 / 11</div>
+
+    <div class="my-auto pt-16">
+      <div class="font-en text-xs tracking-widest text-gray-500 mb-3">STRATEGIC INCOHERENCE</div>
+      <h2 class="ttl text-2xl md:text-4xl mb-12">
+        結果、起きるのが<br>
+        <span class="marker">戦略不整合。</span>
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-8 mb-12 max-w-5xl">
+        <div class="border border-gray-300 p-6">
+          <div class="text-xs font-bold tracking-widest text-gray-500 mb-3">キックオフで決めたコピー</div>
+          <p class="text-base font-bold leading-relaxed">
+            「<strong>前の会社で消耗した方</strong>、<br>
+            ここなら大丈夫です」
+          </p>
+        </div>
+        <div class="border border-gray-300 p-6 bg-gray-50">
+          <div class="text-xs font-bold tracking-widest text-gray-500 mb-3">既存採用ページに書いてある</div>
+          <p class="text-base text-gray-500 leading-relaxed">
+            「<strong>やりがいある仕事です</strong>。<br>
+            アットホームな職場でお待ちしています」
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-black text-white p-8 max-w-5xl mb-8">
+        <div class="grid md:grid-cols-2 gap-6 items-center">
+          <div>
+            <div class="font-en text-xs tracking-widest text-[#FFDE00] mb-2">FACT</div>
+            <div class="font-en text-6xl font-bold">9 / 10</div>
+          </div>
+          <p class="text-base leading-relaxed">
+            求職者は、応募する前に <strong class="text-[#FFDE00]">必ず会社のサイトを確認</strong> します。
+          </p>
+        </div>
+      </div>
+
+      <p class="text-base leading-relaxed max-w-4xl">
+        ここで戦略がブレていると、求人媒体側でどれだけ良い原稿を出しても、<br>
+        応募者が会社サイトを見た瞬間に <strong>離脱</strong> してしまう。<br>
+        <span class="text-gray-500">媒体側の努力が、ここで全部、無駄になります。</span>
+      </p>
+    </div>
+  </section>
+  <aside class="script-panel">
+    <div class="timing">SLIDE 04 ｜ 約2分</div>
+    <h4>戦略不整合の結果を語る</h4>
+    <div class="stage">▶ 結果の提示</div>
+    <div class="talk">
+      「結果、何が起きるかというと——<br>
+      <strong>キックオフで決めたコピーが『前の会社で消耗した方』なのに、既存の採用ページには『やりがいある仕事です』って書いたまま</strong>、という状態」
+    </div>
+    <div class="stage">▶ 致命傷の説明</div>
+    <div class="talk">
+      「これ、私たちは <strong>戦略不整合</strong> って呼んでるんですけど、求人媒体で良い原稿を出して応募者を集めても、応募者が会社のサイト見た瞬間に <strong>離脱</strong> しちゃうんですよ。<br>
+      9割の求職者は応募前にサイトを必ず見るので、ここで戦略がブレてると、媒体側でどれだけ頑張っても <strong>意味がなくなる</strong>。<br>
+      もったいない、すごく。」
+    </div>
+    <div class="react">→ 社長: ……うーん、それは確かに</div>
+    <p class="text-gray-400 text-xs mt-4">▶ ここで社長の同意を取ってから次へ</p>
+  </aside>
+</div>
+
+
+<!-- ============================================ -->
+<!-- Slide 05: 本質 -->
+<!-- ============================================ -->
+<div class="slide-row">
+  <section class="slide">
+    <div class="slide-tag">第2章 — 本質</div>
+    <div class="slide-num">05 / 11</div>
+
+    <div class="my-auto pt-16">
+      <div class="font-en text-xs tracking-widest text-gray-500 mb-3">Q. WHAT IS A RECRUIT SITE?</div>
+      <h2 class="ttl text-2xl md:text-4xl mb-12">
+        そもそも、<br>
+        採用サイトとは何か？
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-6 mb-10">
+        <div class="compare-box bad">
+          <div class="text-xs font-bold tracking-widest text-gray-400 mb-2">よくある採用サイト</div>
+          <h3 class="text-lg font-bold mb-5">会社のパンフレット</h3>
+          <ul class="text-sm text-gray-600 space-y-2 leading-relaxed">
+            <li>・業者がテンプレに会社情報を流し込む</li>
+            <li>・「アットホーム」「やりがい」のポエム</li>
+            <li>・年に1回更新あれば良い方</li>
+            <li>・「会社案内」が中心</li>
+          </ul>
+        </div>
+        <div class="compare-box good">
+          <div class="text-xs font-bold tracking-widest mb-2">フォリオの採用サイト</div>
+          <h3 class="text-lg font-bold mb-5">戦略を求職者の目に届ける装置</h3>
+          <ul class="text-sm space-y-2 leading-relaxed">
+            <li>・採用戦略案を直接翻訳</li>
+            <li>・戦略案で決めた言葉、そのまま</li>
+            <li>・月次で戦略を反映</li>
+            <li>・「求職者を説得する」が中心</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="quote-box max-w-5xl">
+        <p class="text-base font-bold leading-[1.9]">
+          コーポレートサイトは「会社の顔」として、お客様や取引先向けに残してください。<br>
+          フォリオの採用サイトは <strong>"求職者向けの別装置"</strong> として、横に並べて運用します。
+        </p>
+      </div>
+    </div>
+  </section>
+  <aside class="script-panel">
+    <div class="timing">SLIDE 05 ｜ 約4分（最重要）</div>
+    <h4>採用サイトの本来の意味（パンフレット批判 + 再構成 + 配慮）</h4>
+
+    <div class="stage">▶ 根本原因の問いかけ</div>
+    <div class="talk">
+      「で、なぜこういう戦略不整合が起きるかなんですけど——<br>
+      根本的には『採用サイト』ってもの自体が、世の中で <strong>誤解されてる</strong> んです」
+    </div>
+
+    <div class="stage">▶ パンフレット批判</div>
+    <div class="talk">
+      「世の中の採用サイトの多くは、<strong>会社のパンフレット</strong> なんです。<br>
+      会社概要、事業内容、社員の集合写真、で、最後に求人情報。」
+    </div>
+    <div class="talk">
+      「ここが本質的な問題で、パンフレット型のサイトは、<strong>戦略が一切反映されていない</strong>。<br>
+      業者がテンプレに流し込んで、写真撮って、文章書く。完成。」
+    </div>
+    <div class="talk">
+      「結果、量産されるのは『<strong>アットホームな職場でやりがいある仕事ができます</strong>』系の、どこの会社のサイトを見ても <strong>同じ言葉</strong> が並ぶ採用ページ。」
+    </div>
+    <div class="talk">
+      「もし御社が今、こういうパンフレット型サイトを既に持っていても、<strong>採用に効いていない可能性が高い</strong>。理由は、戦略と接続されていないから」
+    </div>
+
+    <div class="stage">▶ ★ 再構成（キーメッセージ）</div>
+    <div class="talk">
+      「私たちが提案する採用サイトは、御社の採用戦略を、<strong>求職者の目に届く形にする</strong> サービスです。<br>
+      キックオフで決めた『誰に・何を・どう伝えるか』を、求職者が画面でスクロールしながら触れる <strong>戦略がそのまま読めるサイト</strong> に翻訳する仕事です。」
+    </div>
+
+    <div class="stage">▶ 既存サイト配慮</div>
+    <div class="talk">
+      「既存のコーポレートサイトは『会社の顔』として残してください。採用サイトは <strong>求職者向けの別の生き物</strong>。横に置くイメージです」
+    </div>
+    <p class="text-gray-400 text-xs mt-4">★ ここが台本v0.5 で最も重要なスライド。比較表を画面で見せながら丁寧に。</p>
+  </aside>
+</div>
+
+
+<!-- ============================================ -->
+<!-- Slide 06: 詳細① 段階1〜3 -->
+<!-- ============================================ -->
+<div class="slide-row">
+  <section class="slide">
+    <div class="slide-tag">第3章 — 詳細 ① 誰に届けるか</div>
+    <div class="slide-num">06 / 11</div>
+
+    <div class="my-auto pt-16">
+      <h2 class="ttl text-2xl md:text-4xl mb-4">
+        届けたい相手は、<br>
+        <span class="marker">求職者ニーズの段階1〜3</span>。
+      </h2>
+      <p class="text-sm text-gray-600 mb-10 max-w-3xl">求職者は5段階のニーズに分かれています。中小企業が狙うべきはどこか。</p>
+
+      <div class="max-w-4xl mb-10">
+        <div class="stage-row">
+          <span class="stage-num">5</span>
+          <span class="stage-label">現状充実</span>
+          <span class="text-sm text-gray-500">満足しているが良い職場があれば検討</span>
+        </div>
+        <div class="stage-row">
+          <span class="stage-num">4</span>
+          <span class="stage-label">ポジティブ転職</span>
+          <span class="text-sm text-gray-500">明確な判断基準で積極的に情報収集</span>
+        </div>
+        <div class="stage-row target">
+          <span class="stage-num">3</span>
+          <span class="stage-label">漠然とした不満・不安</span>
+          <span class="text-sm">今のストレスから逃げたい</span>
+        </div>
+        <div class="stage-row target">
+          <span class="stage-num">2</span>
+          <span class="stage-label">熱量のない転職検討</span>
+          <span class="text-sm">今のままじゃヤバいけど動きたくない</span>
+        </div>
+        <div class="stage-row target">
+          <span class="stage-num">1</span>
+          <span class="stage-label">職業意識の欠如</span>
+          <span class="text-sm">とりあえず働ければ何でもいい</span>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="border border-gray-300 p-5">
+          <div class="text-xs font-bold tracking-widest text-gray-500 mb-2">段階4-5を狙うと</div>
+          <p class="text-sm leading-relaxed">熱量が高く、比較検討の消耗戦になる。大手や都市部の企業に勝つのは難しい。</p>
+        </div>
+        <div class="border border-gray-900 p-5 bg-yellow-50">
+          <div class="text-xs font-bold tracking-widest mb-2">段階1-3を狙うと</div>
+          <p class="text-sm leading-relaxed font-bold">最初に "ここなら安心" と感じた会社に決まりやすい。中小企業の最大の勝ち筋。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <aside class="script-panel">
+    <div class="timing">SLIDE 06 ｜ 約1.5分</div>
+    <h4>段階1〜3 ターゲティングの説明</h4>
+    <div class="stage">▶ 補足解説</div>
+    <div class="talk">
+      「採用には、求職者を5段階に分ける見方があるんですけど、<br>
+      段階1-3は『前職に消耗した・楽な仕事を探してる』層、段階4-5は『キャリアアップを狙う情報収集の熱心な』層です。」
+    </div>
+    <div class="talk">
+      「中小企業が段階4-5を狙うと、大手や都市部企業との比較検討消耗戦になっちゃう。<br>
+      でも段階1-3は『最初に "ここなら安心" と感じた会社に決まる』層なので、<strong>1社目に刺さる</strong> ことが圧倒的に重要なんです。」
+    </div>
+    <div class="talk">
+      「採用サイトは、まさにその『1社目で刺さる』ための装置です。」
+    </div>
+  </aside>
+</div>
+
+
+<!-- ============================================ -->
+<!-- Slide 07: 詳細② 3つの法則 -->
+<!-- ============================================ -->
+<div class="slide-row">
+  <section class="slide">
+    <div class="slide-tag">第3章 — 詳細 ② どう伝えるか</div>
+    <div class="slide-num">07 / 11</div>
+
+    <div class="my-auto pt-16">
+      <h2 class="ttl text-2xl md:text-4xl mb-4">
+        求職者の <span class="marker">3つの壁</span> を壊す、<br>
+        3つの法則。
+      </h2>
+      <p class="text-sm text-gray-600 mb-12 max-w-3xl">
+        段階1-3 の求職者には「不満・不安・不信」の3つの壁があります。これを順番に壊していきます。
+      </p>
+
+      <div class="grid md:grid-cols-3 gap-px bg-gray-300 mb-8">
+        <div class="bg-white p-7">
+          <div class="font-en text-3xl font-bold text-gray-300 mb-3">RULE 1</div>
+          <h3 class="text-lg font-bold mb-2">免罪符の法則</h3>
+          <div class="text-xs font-bold text-gray-500 tracking-widest mb-4">過去への不満の壁</div>
+          <p class="text-sm leading-[1.9]">
+            「あなたが悪いんじゃない、<br>
+            前の○○の仕組みが悪い」と<br>
+            仮想敵を指摘して味方になる。
+          </p>
+        </div>
+        <div class="bg-white p-7">
+          <div class="font-en text-3xl font-bold text-gray-300 mb-3">RULE 2</div>
+          <h3 class="text-lg font-bold mb-2">最小単位の法則</h3>
+          <div class="text-xs font-bold text-gray-500 tracking-widest mb-4">未来への不安の壁</div>
+          <p class="text-sm leading-[1.9]">
+            業務を「○○を○○するだけ」と<br>
+            中学生でも想像できる<br>
+            物理動作まで分解。
+          </p>
+        </div>
+        <div class="bg-white p-7">
+          <div class="font-en text-3xl font-bold text-gray-300 mb-3">RULE 3</div>
+          <h3 class="text-lg font-bold mb-2">フィルムの法則</h3>
+          <div class="text-xs font-bold text-gray-500 tracking-widest mb-4">企業への不信の壁</div>
+          <p class="text-sm leading-[1.9]">
+            形容詞ではなく、<br>
+            ビデオカメラで撮れる<br>
+            具体シーンで描写する。
+          </p>
+        </div>
+      </div>
+
+      <p class="text-xs text-gray-500 max-w-4xl">
+        ※「アットホーム」「やりがい」「成長できる」など、ブラック企業でも書ける形容詞は<strong>禁止語</strong>として一切使いません。
+      </p>
+    </div>
+  </section>
+  <aside class="script-panel">
+    <div class="timing">SLIDE 07 ｜ 約1.5分</div>
+    <h4>3法則の概要を伝える</h4>
+    <div class="stage">▶ 概要</div>
+    <div class="talk">
+      「段階1-3の求職者の頭の中には、<strong>不満・不安・不信</strong>の3つの壁があります。これを順に壊す3つの法則を私たちは持っています。」
+    </div>
+    <div class="talk">
+      「<strong>免罪符の法則</strong>: 過去への不満を『前職の仕組みが悪い』と仮想敵で言語化する。<br>
+      <strong>最小単位の法則</strong>: 未来の不安を『○○を○○するだけ』と物理動作で安心させる。<br>
+      <strong>フィルムの法則</strong>: 企業への不信を『ビデオカメラで撮れる具体シーン』で覆す。」
+    </div>
+    <div class="talk">
+      「言葉だけだと分かりにくいので、次から実際のサンプルでお見せします。」
+    </div>
+    <p class="text-gray-400 text-xs mt-4">▶ サンプル提示へ繋ぐ</p>
+  </aside>
+</div>
+
+
+<!-- ============================================ -->
+<!-- Slide 08: サンプル① -->
+<!-- ============================================ -->
+<div class="slide-row">
+  <section class="slide">
+    <div class="slide-tag">第4章 — サンプル ①</div>
+    <div class="slide-num">08 / 11</div>
+
+    <div class="my-auto pt-16">
+      <div class="font-en text-xs tracking-widest text-gray-500 mb-3">SAMPLE 01 — TOP HERO COPY</div>
+      <h2 class="ttl text-xl md:text-3xl mb-12 text-gray-600">
+        TOPページの、最初の一行。
+      </h2>
+
+      <div class="quote-box mb-12 px-12 py-12 max-w-5xl">
+        <p class="ttl text-2xl md:text-5xl leading-[1.4]">
+          前の会社で消耗したのは、<br>
+          あなたのせいじゃない。
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl">
+        <div>
+          <div class="text-xs font-bold tracking-widest text-gray-500 mb-2">なぜ、この言葉か</div>
+          <p class="text-sm leading-[2]">段階1〜3 の求職者の心に、<strong>直接刺さる</strong>言葉だから。</p>
+        </div>
+        <div>
+          <div class="text-xs font-bold tracking-widest text-gray-500 mb-2">どの法則か</div>
+          <p class="text-sm leading-[2]"><strong>免罪符の法則</strong>。「前職の仕組みが悪い」と仮想敵を指摘する構文。</p>
+        </div>
+        <div>
+          <div class="text-xs font-bold tracking-widest text-gray-500 mb-2">普通との違い</div>
+          <p class="text-sm leading-[2]">普通の採用サイトには <strong>絶対書かれない</strong> 言葉。だから差別化できる。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <aside class="script-panel">
+    <div class="timing">SLIDE 08 ｜ 約3分（実例 + サンプル）</div>
+    <h4>★ 失敗事例（口頭）→ サンプル①ヒーローコピー</h4>
+
+    <div class="stage" style="background:#FFDE00;color:#111;padding:6px 10px;border-radius:3px;display:inline-block;margin-bottom:8px;">▶ ★ 失敗ストーリー（口頭のみ・スライドには載せない）</div>
+    <div class="talk">
+      「具体例で話しますね。<br>
+      これ、他の会社さんのリニューアル前のサイトなんですけど、正直、弊社で運用してて、他のクライアントさんと比べてもそんな悪い条件ではないし、ターゲットが狭いわけでもなかったんです。」
+    </div>
+    <div class="talk">
+      「でも、応募数自体がそんなに取れなかったんですよ。実際に応募が入っても、面接にくる率も少なくて。」
+    </div>
+    <div class="talk">
+      「色々理由はあると思うんですけど、書いてある内容が『<strong>創業○○年、信頼の技術力でお客様に応えます</strong>』とか『<strong>アットホームな職場でやりがいを持って働けます</strong>』だったんです。」
+    </div>
+    <div class="talk">
+      「9割以上の求職者はサイトを見てから応募するので、この内容だと <strong>求職者が読んで応募したくなる言葉じゃない</strong> じゃないですか。」
+    </div>
+    <div class="talk">
+      「<strong>戦略がないまま採用サイトを作ると、まずこうなります。</strong>」
+    </div>
+    <p class="text-gray-400 text-xs my-4 border-t border-gray-700 pt-3">★ ここはスライドに載せず、口頭で語る。失敗例 → 成功サンプル の対比で説得力UP</p>
+
+    <div class="stage">▶ サンプル提示（成功例）</div>
+    <div class="talk">
+      「で、戦略のあるサイトはどう違うか。架空のサンプルですけど、TOPページのヒーローコピー、ご覧ください。」
+    </div>
+    <div class="talk">
+      「『<strong>前の会社で消耗したのは、あなたのせいじゃない</strong>』<br>
+      ……普通の採用サイトには絶対書かれない言葉ですよね。」
+    </div>
+
+    <div class="stage">▶ 解説</div>
+    <div class="talk">
+      「でもこれ、<strong>ターゲットの心に直接刺さる言葉</strong> なんです。<br>
+      段階1〜3、つまり前職に疲れて『楽な職場ないかな』って探している人にだけ刺さるよう、設計してます。」
+    </div>
+    <p class="text-gray-400 text-xs mt-4">▶ サンプル②③ に進む</p>
+  </aside>
+</div>
+
+
+<!-- ============================================ -->
+<!-- Slide 09: サンプル ②③ -->
+<!-- ============================================ -->
+<div class="slide-row">
+  <section class="slide">
+    <div class="slide-tag">第4章 — サンプル ②③</div>
+    <div class="slide-num">09 / 11</div>
+
+    <div class="my-auto pt-16">
+      <h2 class="ttl text-xl md:text-3xl mb-12 text-gray-600">
+        仕事内容と、社員の声。
+      </h2>
+
+      <div class="mb-10 max-w-5xl">
+        <div class="font-en text-xs tracking-widest text-gray-500 mb-3">SAMPLE 02 — JOB DESCRIPTION（最小単位の法則）</div>
+        <div class="quote-box mb-4 px-8 py-6">
+          <p class="text-xl md:text-2xl font-bold leading-relaxed">
+            最初の2週間は、ほぼホウキだけです。
+          </p>
+        </div>
+        <p class="text-sm text-gray-700 leading-relaxed">
+          「未経験歓迎・丁寧に指導します」では伝わらない。動作レベルまで分解することで、
+          <strong>「初日から放置されたら…」</strong> という求職者の最大の不安を消します。
+        </p>
+      </div>
+
+      <div class="max-w-5xl">
+        <div class="font-en text-xs tracking-widest text-gray-500 mb-3">SAMPLE 03 — STAFF VOICE（フィルムの法則）</div>
+        <div class="quote-box mb-4 px-8 py-6">
+          <p class="text-xl md:text-2xl font-bold leading-[1.7]">
+            新人がクロスを切り間違えた時、先輩が<br>
+            「これ別の現場で使えるからいいよ」と笑って裏に片付けます。
+          </p>
+        </div>
+        <p class="text-sm text-gray-700 leading-relaxed">
+          「アットホームな職場」と100回書くより、<strong>このシーン1個</strong>の方が信頼されます。<br>
+          ビデオカメラで撮影できる具体的な場面に翻訳することがフィルムの法則です。
+        </p>
+      </div>
+    </div>
+  </section>
+  <aside class="script-panel">
+    <div class="timing">SLIDE 09 ｜ 約2分</div>
+    <h4>サンプル②③ の解説</h4>
+    <div class="stage">▶ サンプル② 仕事内容</div>
+    <div class="talk">
+      「次に仕事内容のページ。<br>
+      『<strong>最初の2週間は、ほぼホウキだけです</strong>』<br>
+      ……これも普通の採用サイトには書かないですよね。普通は『未経験歓迎、丁寧に指導します』程度で済ませる。」
+    </div>
+    <div class="talk">
+      「でも、本当に転職を悩んでいる未経験者って、<strong>『初日から放置されたらどうしよう』</strong> って心配なんですよ。なので、『2週間はホウキとおつかいだけ』と具体的に書く。<br>
+      不安が消える。これだけで応募率が変わります。」
+    </div>
+    <div class="stage">▶ サンプル③ 社員の声</div>
+    <div class="talk">
+      「もう1つ。よくある『社員の声』ページではなく、<strong>実際の場面</strong>を書いています。<br>
+      『新人がクロスを切り間違えた時、先輩が「これ別の現場で使えるからいいよ」と笑って裏に片付ける』<br>
+      『アットホームな職場』と100回書くより、<strong>このシーン1個</strong>の方が信頼されるんです。」
+    </div>
+  </aside>
+</div>
+
+
+<!-- ============================================ -->
+<!-- Slide 10: 立ち上げフロー -->
+<!-- ============================================ -->
+<div class="slide-row">
+  <section class="slide">
+    <div class="slide-tag">第5章 — 実行</div>
+    <div class="slide-num">10 / 11</div>
+
+    <div class="my-auto pt-16">
+      <h2 class="ttl text-2xl md:text-4xl mb-4">
+        契約から本公開まで、<br>
+        <span class="marker">2週間。</span>
+      </h2>
+      <p class="text-sm text-gray-600 mb-10 max-w-3xl">採用戦略案がすでにあるため、ヒアリング工数ゼロで立ち上がります。</p>
+
+      <div class="max-w-4xl mb-8">
+        <div class="tl-row">
+          <span class="tl-day">DAY 1</span>
+          <div class="flex-1">
+            <strong class="block mb-1">契約締結</strong>
+            <span class="text-sm text-gray-600">電子契約書をメールで送付。ご署名で完了。</span>
+          </div>
+        </div>
+        <div class="tl-row">
+          <span class="tl-day">DAY 2</span>
+          <div class="flex-1">
+            <strong class="block mb-1">ドメイン取得 / サイト準備開始</strong>
+            <span class="text-sm text-gray-600">採用戦略案を元にフォリオがサイト構築開始。</span>
+          </div>
+        </div>
+        <div class="tl-row">
+          <span class="tl-day hot">DAY 5</span>
+          <div class="flex-1">
+            <strong class="block mb-1">★ 初稿サイト確認</strong>
+            <span class="text-sm text-gray-600">URL でご覧いただき、修正のフィードバックをいただきます。</span>
+          </div>
+        </div>
+        <div class="tl-row">
+          <span class="tl-day">DAY 6-9</span>
+          <div class="flex-1">
+            <strong class="block mb-1">フィードバック反映</strong>
+            <span class="text-sm text-gray-600">いただいた修正内容をサイトに反映。</span>
+          </div>
+        </div>
+        <div class="tl-row">
+          <span class="tl-day hot">DAY 10</span>
+          <div class="flex-1">
+            <strong class="block mb-1">★ 本公開</strong>
+            <span class="text-sm text-gray-600">独自ドメインで公開。求人媒体・SNSで案内開始可能。</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="quote-box max-w-4xl">
+        <strong class="block mb-1 text-sm">ご準備いただくもの（最小限）</strong>
+        <p class="text-sm leading-relaxed">採用戦略案で既に CS からご依頼している写真素材のみ。<strong>スマホ撮影 → LINE で送信</strong>でOKです。</p>
+      </div>
+    </div>
+  </section>
+  <aside class="script-panel">
+    <div class="timing">SLIDE 10 ｜ 約1.5分</div>
+    <h4>立ち上げフローの説明</h4>
+    <div class="stage">▶ フロー提示</div>
+    <div class="talk">
+      「立ち上げまでの流れ、お伝えします。<br>
+      契約完了後、明日にはドメイン取得とサイト準備に入ります。<br>
+      <strong>5営業日後に、初稿の御社サイトをお見せします</strong>。<br>
+      ご覧いただいて、修正のフィードバックをもらいます。<br>
+      問題なければ本公開。<br>
+      ……<strong>2週間で、御社の採用戦略が体現されたサイトが世に出ます</strong>。」
+    </div>
+    <div class="stage">▶ 準備の手軽さ強調</div>
+    <div class="talk">
+      「ご準備いただくのは、CSの担当が戦略案でお願いしている写真だけ。スマホで撮ってLINEで送ってもらうレベルでOKです。」
+    </div>
+  </aside>
+</div>
+
+
+<!-- ============================================ -->
+<!-- Slide 11: 料金・特約・既存サイト -->
+<!-- ============================================ -->
+<div class="slide-row">
+  <section class="slide">
+    <div class="slide-tag">第6章 — 条件</div>
+    <div class="slide-num">11 / 11</div>
+
+    <div class="my-auto pt-16">
+      <h2 class="ttl text-2xl md:text-4xl mb-12">
+        料金は、<span class="marker">シンプルに。</span>
+      </h2>
+
+      <table class="data-table w-full text-sm md:text-base mb-10 max-w-5xl">
+        <tbody>
+          <tr>
+            <th>初期費用</th>
+            <td>
+              <strong>4,000円</strong>（税抜）
+              <span class="block text-xs text-gray-500 mt-1">ドメイン取得代 2,000円 + AI使用料 2,000円（実費）</span>
+            </td>
+          </tr>
+          <tr>
+            <th>月額</th>
+            <td>
+              <strong>10,000円</strong>（税抜）
+              <span class="block text-xs text-gray-500 mt-1">サーバー代・運用・修正対応・月次更新 すべて込み</span>
+            </td>
+          </tr>
+          <tr>
+            <th>年次更新料</th>
+            <td>
+              <strong>4,000円 / 年</strong>（税抜）
+              <span class="block text-xs text-gray-500 mt-1">ドメイン更新 + AI使用料（契約2年目から毎年1回）</span>
+            </td>
+          </tr>
+          <tr>
+            <th>再開料</th>
+            <td>
+              <strong>4,000円</strong>（税抜）<span class="text-xs text-gray-500 ml-2">解約後の再契約時のみ</span>
+            </td>
+          </tr>
+          <tr>
+            <th>契約期間</th>
+            <td>
+              <strong>月単位</strong>（縛りなし、いつでも解約可）
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="grid md:grid-cols-2 gap-6 max-w-5xl">
+        <div class="border-l-4 border-yellow-400 bg-yellow-50 p-5">
+          <h4 class="font-bold mb-2">特約: 専属人事サービス契約期間中のみ公開</h4>
+          <p class="text-xs leading-[1.9]">
+            このサイトの目的は「会社案内」ではなく「<strong>戦略を求職者に届ける</strong>」こと。<br>
+            専属人事サービスを終了されると戦略の継続的な見直しが止まり、サイトと現場の実態がズレてしまうため。
+          </p>
+        </div>
+        <div class="border-l-4 border-gray-400 bg-gray-50 p-5">
+          <h4 class="font-bold mb-2">既存サイトとの関係</h4>
+          <p class="text-xs leading-[1.9]">
+            基本は <strong>採用ページを置き換え、1本化</strong> を推奨。<br>
+            既存制作会社さんとの関係上難しい場合は、<strong>別URLで併設</strong>運用も可能です。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <aside class="script-panel">
+    <div class="timing">SLIDE 11 ｜ 約2分</div>
+    <h4>料金・特約・3択クロージング</h4>
+    <div class="stage">▶ 料金提示</div>
+    <div class="talk">
+      「料金、整理します。<br>
+      <strong>初期費用 4,000円。</strong> ドメイン代 + AI使用料の実費ぴったり。<br>
+      <strong>月額 1万円。</strong> 運用・修正対応すべて込み。<br>
+      2年目以降は <strong>年に1回 4,000円</strong> だけドメイン更新で別建て。<br>
+      解約縛りなし、月単位で解約できます。」
+    </div>
+    <div class="stage">▶ 特約の説明</div>
+    <div class="talk">
+      「一つだけ特約があって、このサイトが公開されるのは <strong>専属人事サービスが契約として走っている間だけ</strong>。<br>
+      『え〜』って言われるんですけど、これは『戦略を求職者に届ける』のがゴールだからで、専属人事を解約するとサイトの内容と現場がズレて意味のないサイトになってしまうから、です。」
+    </div>
+    <div class="stage">▶ 3択クロージング (口頭で)</div>
+    <div class="talk">
+      「では、お返事は3つ。<br>
+      <strong>A. やる</strong> → 本日中に契約書送付・来週後半に初稿。<br>
+      <strong>B. 検討したい</strong> → 1週間後にお電話で再度ご回答ください。<br>
+      <strong>C. 今は見送る</strong> → 本体サービスをしっかり進めます。<br>
+      どれがいいですか？」
+    </div>
+    <p class="text-gray-400 text-xs mt-4">★ ここがクロージング。期限を切ること。</p>
+  </aside>
+</div>
+
+
+</body>
+</html>
